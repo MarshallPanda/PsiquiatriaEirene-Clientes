@@ -1,0 +1,5 @@
+# Archivos de configuración con secretos
+.env
+# Archivos del sistema
+node_modules/
+.DS_Store

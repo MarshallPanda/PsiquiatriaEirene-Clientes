@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIRENE | Clínica Psicológica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- ✅ NUEVO: Estilos de los chatbots flotantes -->
+    <link rel="stylesheet" href="chatbots.css">
+</head>
+<body>
+    <header>
+        <div class="logo">EIRENE</div>
+        <div class="menu-toggle" id="mobile-menu">☰</div>
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Reserva</a></li>
+                <li><a href="#seguimiento" class="nav-highlight">Seguimiento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Encuentra tu equilibrio emocional</h1>
+                <p>Un espacio seguro y confidencial diseñado para acompañarte en tu proceso de sanación y autodescubrimiento.</p>
+                <a href="#contacto" class="btn-primary w-100-mobile">Agendar mi cita</a>
+            </div>
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Consultorio Eirene">
+            </div>
+        </div>
+        <div class="separador"></div>
+        <div class="carousel-container">
+            <div class="slider">
+                <div class="slide-track left">
+                    <img src="https://images.unsplash.com/photo-1493804714600-d0e1542f4cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c1">
+                    <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c2">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c3">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c4">
+                    <img src="https://images.unsplash.com/photo-1493804714600-d0e1542f4cd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c1">
+                    <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="c2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="bg-light">
+        <div class="container">
+            <div class="nosotros-grid">
+                <div class="nosotros-text">
+                    <h2>Nuestra Historia</h2>
+                    <p>En Clínica EIRENE nacimos con un propósito claro: democratizar la salud mental de excelencia. Empezamos como un pequeño consultorio y hemos evolucionado hasta convertirnos en un refugio integral.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nuestra Clínica" class="rounded-img">
+            </div>
+            <div class="separador"></div>
+            <div class="text-center">
+                <h2>Nuestra Ubicación</h2>
+                <p>Atendemos de manera presencial y virtual para adaptarnos a tus necesidades.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="container text-center">
+            <h2>Especialidades Clínicas</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <h3>Psiquiatría Integral</h3>
+                    <p>Evaluación médica, diagnóstico y tratamiento farmacológico monitoreado.</p>
+                </div>
+                <div class="servicio-card">
+                    <h3>Psicoterapia Individual</h3>
+                    <p>Acompañamiento terapéutico basado en evidencia para adultos y adolescentes.</p>
+                </div>
+                <div class="servicio-card">
+                    <h3>Terapia de Pareja</h3>
+                    <p>Intervención para la resolución de conflictos y reestructuración de vínculos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="bg-gradient text-dark">
+        <div class="container">
+            <div class="contacto-header text-center">
+                <h2 class="title-1">Da el primer paso</h2>
+                <p class="text-3">Estamos aquí para hacer este proceso lo más sencillo y seguro posible.</p>
+            </div>
+            
+            <div class="wizard-container glass-panel">
+                <div class="wizard-progress">
+                    <div class="step-indicator active" id="ind-1">1. Especialista</div>
+                    <div class="step-indicator" id="ind-2">2. Horario</div>
+                    <div class="step-indicator" id="ind-3">3. Datos</div>
+                </div>
+
+                <form id="citaForm" class="reserva-form">
+                    
+                    <div class="wizard-step active" id="step-1">
+                        <h3 class="step-title">¿Con quién te gustaría atenderte?</h3>
+                        <div class="psicologos-selector" id="contenedorPsicologos">
+                            <p style="text-align:center; width: 100%;">Cargando especialistas disponibles en línea...</p>
+                        </div>
+                        <div class="wizard-actions right">
+                            <button type="button" class="btn-primary" id="btn-next-1">Continuar</button>
+                        </div>
+                    </div>
+
+                    <div class="wizard-step" id="step-2">
+                        <h3 class="step-title">Selecciona tu disponibilidad</h3>
+                        
+                        <div style="background: rgba(143,165,150,0.15); padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid var(--accent); text-align: center;">
+                            <p id="horarioHint" style="color: var(--primary); font-weight: 600; font-size: 0.9rem;">Cargando disponibilidad...</p>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Fecha preferida</label>
+                                <input type="date" id="fecha" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Hora preferida</label>
+                                <input type="time" id="hora" required>
+                            </div>
+                        </div>
+                        <div class="wizard-actions space-between">
+                            <button type="button" class="btn-secondary" id="btn-prev-2">Volver</button>
+                            <button type="button" class="btn-primary" id="btn-next-2">Continuar</button>
+                        </div>
+                    </div>
+
+                    <div class="wizard-step" id="step-3">
+                        <h3 class="step-title">Tus datos de contacto</h3>
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Nombre Completo</label>
+                                <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+                            </div>
+                            <div class="input-group">
+                                <label>DNI</label>
+                                <input type="text" id="dni" placeholder="Ej. 12345678" required pattern="[0-9]{8}" maxlength="8" title="Debe contener exactamente 8 números">
+                            </div>
+                            <div class="input-group">
+                                <label>Correo Electrónico</label>
+                                <input type="email" id="email" placeholder="tu@correo.com" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Teléfono / WhatsApp</label>
+                                <input type="tel" id="telefono" placeholder="Ej. 987654321" required>
+                            </div>
+                        </div>
+                        <div class="wizard-actions space-between">
+                            <button type="button" class="btn-secondary" id="btn-prev-3">Volver</button>
+                            <button type="submit" id="btnSubmit" class="btn-submit">Confirmar Reserva</button>
+                        </div>
+                    </div>
+
+                    <div id="resultadoCita" class="hidden success-box glass-card">
+                        <div class="success-icon">✓</div>
+                        <h3>¡Reserva registrada!</h3>
+                        <p>Guarda tu código único de seguimiento:</p>
+                        <strong id="codigoUnico" style="word-break: break-all;"></strong>
+                        <p>Puedes usar este código abajo para consultar el estado de tu aprobación en tiempo real.</p>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="seguimiento" class="bg-light">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 40px;">
+                <h2>Módulo de Seguimiento de Citas</h2>
+                <p>Verifica si tu psicólogo ya aceptó, reagendó o procesó tu solicitud.</p>
+            </div>
+            <div class="tracking-container glass-panel" style="max-width: 650px; margin: 0 auto;">
+                <form id="trackingForm">
+                    <div class="input-group" style="margin-bottom: 20px;">
+                        <label>Ingresa el Código Único de tu Reserva</label>
+                        <input type="text" id="codigoBuscar" placeholder="Ej. 7f064ffbfd2d784e6e5f64..." required style="padding:15px; border: 1px solid #ccd5d0; border-radius:8px; width:100%;">
+                    </div>
+                    <button type="submit" id="btnBuscar" class="btn-primary w-100" style="padding:15px;">Consultar Estado</button>
+                </form>
+
+                <div id="resultadoTracking" class="hidden mt-20 glass-card text-left" style="padding: 30px; margin-top:30px;">
+                    <h3 style="margin-bottom: 20px; color:var(--primary); font-size:1.4rem; border-bottom:1px solid #ddd; padding-bottom:10px;">Información de tu Cita</h3>
+                    <div class="track-details">
+                        <p><strong>Paciente:</strong> <span id="trackNombre"></span></p>
+                        <p><strong>DNI:</strong> <span id="trackDni"></span></p>
+                        <p><strong>Profesional:</strong> <span id="trackDoctor"></span></p>
+                        <p><strong>Fecha Programada:</strong> <span id="trackFecha"></span></p>
+                        <p><strong>Hora:</strong> <span id="trackHora"></span></p>
+                        <div class="status-container">
+                            <strong>Estado:</strong>
+                            <span id="trackEstado" class="status-badge"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="errorTracking" class="hidden alert-box" style="margin-top: 25px; color: #c0392b; font-weight: 600; text-align: center;">
+                    El código ingresado no corresponde a ninguna cita activa.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Clínica EIRENE. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- ============================================================
+         ✅ NUEVO: HTML de los dos chatbots flotantes
+         Coloca esto justo antes del cierre </body>
+    ============================================================ -->
+
+    <!-- BOT 1: Encontrar Psicólogo -->
+    <div id="chat-window-finder" class="chatbot-window">
+        <div class="chat-header chat-header-finder">
+            <div class="chat-header-info">
+                <span class="chat-header-emoji">🔍</span>
+                <div class="chat-header-text">
+                    <strong>Encuentra tu Psicólogo</strong>
+                    <small>Asistente EIRENE</small>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chat-close-finder" aria-label="Cerrar">✕</button>
+        </div>
+        <div class="chat-messages" id="chat-msgs-finder"></div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input-finder" class="chat-input" placeholder="¿Qué tipo de ayuda buscas?" autocomplete="off">
+            <button id="chat-send-finder" class="chat-send-btn send-finder" aria-label="Enviar">➤</button>
+        </div>
+    </div>
+
+    <!-- BOT 2: Apoyo Emocional -->
+    <div id="chat-window-support" class="chatbot-window">
+        <div class="chat-header chat-header-support">
+            <div class="chat-header-info">
+                <span class="chat-header-emoji">💙</span>
+                <div class="chat-header-text">
+                    <strong>Apoyo Emocional</strong>
+                    <small>Bot de acompañamiento</small>
+                </div>
+            </div>
+            <button class="chat-close-btn" id="chat-close-support" aria-label="Cerrar">✕</button>
+        </div>
+        <div class="chat-messages" id="chat-msgs-support"></div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input-support" class="chat-input" placeholder="Cuéntame cómo te sientes..." autocomplete="off">
+            <button id="chat-send-support" class="chat-send-btn send-support" aria-label="Enviar">➤</button>
+        </div>
+    </div>
+
+    <!-- Botones flotantes -->
+    <div class="chatbot-fabs">
+        <button class="chatbot-fab fab-finder" id="fab-finder" aria-label="Abrir asistente para encontrar psicólogo">
+            <span class="fab-emoji">🔍</span>
+            <span class="fab-label">Buscar Psicólogo</span>
+        </button>
+        <button class="chatbot-fab fab-support" id="fab-support" aria-label="Abrir chat de apoyo emocional">
+            <span class="fab-emoji">💙</span>
+            <span class="fab-label">Apoyo Emocional</span>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="script.js"></script>
+    <!-- ✅ NUEVO: Script de los chatbots (carga normal, no module) -->
+    <script src="chatbot.js"></script>
+
+</body>
+</html>
